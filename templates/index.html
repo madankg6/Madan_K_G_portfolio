@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ profile.name }} | AI/ML Developer & Computer Science Student</title>
+<meta name="description" content="Portfolio of Madan_K_G— Computer Science student building AI, machine learning, data analytics and software applications.">
+<meta name="author" content="{{ profile.name }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<header class="navbar">
+<div class="container nav-wrap">
+<a href="#home" class="logo">Madan_K_G<span>.</span></a>
+<nav>
+<a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+<a href="#projects">Projects</a><a href="#journey">Journey</a>
+<a href="#education">Education</a><a href="#contact">Contact</a>
+</nav>
+<a class="nav-cta" href="#contact">Let's Connect</a>
+</div>
+</header>
+
+<main>
+
+<section id="home" class="hero">
+<div class="hero-grid container">
+<div class="hero-copy">
+<div class="status"><span></span> Open to learning & opportunities</div>
+<p class="eyebrow">HELLO, I'M</p>
+<h1>Madan_K_G</h1>
+<h2>Building <span>intelligent</span> applications with AI & code.</h2>
+<p class="hero-text">
+I'm a Computer Science student passionate about Artificial Intelligence,
+Machine Learning, Python, software development and practical technology solutions.
+</p>
+<div class="actions">
+<a class="button primary" href="#projects">Explore Projects</a>
+<a class="button secondary" href="#contact">Let's Connect</a>
+</div>
+<div class="social-row">
+<a href="{{ profile.github }}" target="_blank">GitHub ↗</a>
+<a href="{{ profile.linkedin }}" target="_blank">LinkedIn ↗</a>
+<a href="{{ profile.leetcode }}" target="_blank">LeetCode ↗</a>
+</div>
+</div>
+
+<div class="hero-art">
+<div class="orb orb-one"></div><div class="orb orb-two"></div>
+<div class="ai-panel">
+<div class="panel-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>madan_ai.py</span></div>
+<div class="code">
+<p><b>class</b> Developer:</p>
+<p class="indent"><b>focus</b> = <em>"AI / ML"</em></p>
+<p class="indent"><b>language</b> = <em>"Python"</em></p>
+<p class="indent"><b>mindset</b> = <em>"Build"</em></p>
+<p class="indent"><b>goal</b> = <em>"Solve problems"</em></p><br>
+<p><b>while</b> learning:</p><p class="indent">build()</p>
+<p class="indent">experiment()</p><p class="indent">improve()</p>
+</div>
+</div>
+<div class="floating-chip chip-ai">AI</div>
+<div class="floating-chip chip-ml">ML</div>
+<div class="floating-chip chip-python">Python</div>
+</div>
+</div>
+</section>
+
+<section id="about" class="section">
+<div class="container">
+<div class="section-head"><p>01 — ABOUT</p><h2>Curiosity into <span>projects.</span></h2></div>
+<div class="about-grid">
+<div class="about-copy">
+<p>I am a Computer Science student interested in Artificial Intelligence, Machine Learning, software development, data and emerging technologies.</p>
+<p>I enjoy learning by building practical applications, experimenting with new ideas and strengthening my programming and problem-solving skills.</p>
+<div class="quote">Learn. Build. Experiment. Improve.</div>
+</div>
+<div class="glass-card profile-card">
+<div class="profile-avatar">
+<img src="{{ url_for('static', filename='assets/profile.jpg') }}" alt="Madan K G profile photo">
+<span>M</span>
+</div>
+<div><p class="mini-label">CURRENT FOCUS</p><h3>AI / ML Engineering</h3>
+<p class="muted">Building practical intelligent applications and learning how to take models from idea to usable software.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="skills" class="section dark">
+<div class="container">
+<div class="section-head"><p>02 — SKILLS</p><h2>Tools for <span>building.</span></h2></div>
+<div class="skills-grid">
+<article class="skill-card"><span>01</span><h3>Programming</h3><div class="tags"><span>Python</span><span>C</span><span>C++</span><span>Java</span><span>SQL</span></div></article>
+<article class="skill-card"><span>02</span><h3>AI / Machine Learning</h3><div class="tags"><span>Machine Learning</span><span>Deep Learning</span><span>NLP</span><span>Computer Vision</span><span>LLM</span><span>RAG</span></div></article>
+<article class="skill-card"><span>03</span><h3>Data</h3><div class="tags"><span>Pandas</span><span>NumPy</span><span>EDA</span><span>Matplotlib</span><span>R</span></div></article>
+<article class="skill-card"><span>04</span><h3>Web</h3><div class="tags"><span>HTML</span><span>CSS</span><span>Flask</span><span>Streamlit</span></div></article>
+<article class="skill-card"><span>05</span><h3>Databases</h3><div class="tags"><span>MySQL</span><span>SQL</span><span>MongoDB</span><span>NoSQL</span></div></article>
+<article class="skill-card"><span>06</span><h3>Tools</h3><div class="tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Jupyter</span><span>LeetCode</span></div></article>
+</div>
+</div>
+</section>
+
+<section id="projects" class="section">
+<div class="container">
+<div class="section-head"><p>03 — PROJECTS</p><h2>Proof through <span>building.</span></h2></div>
+<article class="featured-project">
+<div>
+<p class="project-kicker">FEATURED PROJECT · AI / NLP</p>
+<h3>AI Resume Analyzer & Job Recommendation System</h3>
+<p class="muted large">An AI-powered application that extracts resume information, identifies skills, compares them with job roles, analyzes gaps, recommends suitable roles and generates learning roadmaps.</p>
+<div class="tags"><span>Python</span><span>NLP</span><span>Streamlit</span><span>PDF/DOCX</span><span>Machine Learning</span></div>
+<a class="text-link" href="#contact">Discuss Project →</a>
+</div>
+<div class="workflow"><div>Resume Upload</div><b>↓</b><div>Text Extraction</div><b>↓</b><div>Skill Extraction</div><b>↓</b><div>Job Matching</div><b>↓</b><div>Skill Gap</div><b>↓</b><div>Learning Roadmap</div></div>
+</article>
+<div class="projects-grid">
+<article class="project-card"><div class="project-top"><span>01</span><small>GENERATIVE AI</small></div><h3>Domain-Specific RAG Chatbot</h3><p>Document question-answering system using retrieval and LLM generation to answer from uploaded content.</p><div class="tags"><span>Python</span><span>LangChain</span><span>RAG</span><span>LLM</span></div></article>
+<article class="project-card"><div class="project-top"><span>02</span><small>DEEP LEARNING</small></div><h3>CNN Image Classification</h3><p>CNN application covering preprocessing, training, evaluation, prediction and Streamlit deployment.</p><div class="tags"><span>Python</span><span>TensorFlow</span><span>CNN</span><span>Streamlit</span></div></article>
+<article class="project-card"><div class="project-top"><span>03</span><small>MACHINE LEARNING</small></div><h3>Medical Cost Prediction</h3><p>Regression project for exploring medical insurance data and predicting insurance costs.</p><div class="tags"><span>Python</span><span>Pandas</span><span>Regression</span><span>EDA</span></div></article>
+<article class="project-card"><div class="project-top"><span>04</span><small>DATA ANALYTICS</small></div><h3>Airbnb Price Analysis</h3><p>Data analytics and regression project exploring listing features and price relationships.</p><div class="tags"><span>Python</span><span>EDA</span><span>Regression</span><span>Data</span></div></article>
+</div>
+</div>
+</section>
+
+<section class="section dark">
+<div class="container">
+<div class="section-head"><p>04 — WHAT I BUILD</p><h2>Ideas into <span>solutions.</span></h2></div>
+<div class="build-grid">
+<article class="build-card"><span>01</span><h3>AI Applications</h3><p>Practical applications using AI and machine learning.</p></article>
+<article class="build-card"><span>02</span><h3>Intelligent Automation</h3><p>Smarter workflows that reduce repetitive manual work.</p></article>
+<article class="build-card"><span>03</span><h3>Data-Driven Apps</h3><p>Applications that turn data into useful insights.</p></article>
+<article class="build-card"><span>04</span><h3>Developer Tools</h3><p>Useful software that solves practical problems.</p></article>
+</div>
+</div>
+</section>
+
+<section id="journey" class="section">
+<div class="container">
+<div class="section-head"><p>05 — JOURNEY</p><h2>Learning by <span>building.</span></h2></div>
+<div class="timeline">
+<article><span>FOUNDATION</span><h3>Computer Science Fundamentals</h3><p>Programming, algorithms, data structures and core CS concepts.</p></article>
+<article><span>DEVELOPMENT</span><h3>Programming & Software</h3><p>Python, Java, C/C++, SQL, web development and databases.</p></article>
+<article><span>AI / ML</span><h3>Artificial Intelligence</h3><p>Machine learning, deep learning, NLP, computer vision and generative AI.</p></article>
+<article><span>PROJECT BUILDING</span><h3>From Knowledge to Applications</h3><p>Building practical AI, ML, analytics and software projects.</p></article>
+<article><span>NEXT</span><h3>AI Engineering & Deployment</h3><p>Deepening skills in AI engineering, cloud and real-world deployment.</p></article>
+</div>
+</div>
+</section>
+
+<section id="education" class="section dark">
+<div class="container">
+<div class="section-head"><p>06 — EDUCATION</p><h2>Academic <span>foundation.</span></h2></div>
+<div class="education"><div><span>COMPUTER SCIENCE</span><h3>Bachelor's Degree in Computer Science</h3><p>[East Point College of Engineering & Technology]</p><p>[2024] — [2028]</p></div><div class="degree-mark">CS</div></div>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<div class="section-head"><p>07 — CERTIFICATIONS & ACHIEVEMENTS</p><h2>Keep <span>growing.</span></h2></div>
+<div class="placeholder-grid">
+<article><span>01</span><h3>Certification Name</h3><p>Issuing Organization · Year</p></article>
+<article><span>02</span><h3>Hackathon / Achievement</h3><p>Organization / Event · Year</p></article>
+<article><span>03</span><h3>Coding Achievement</h3><p>Platform / Competition · Year</p></article>
+</div>
+</div>
+</section>
+
+<section class="section dark">
+<div class="container coding-grid">
+<div><p class="section-label">08 — CODING</p><h2>Practice. <span>Build. Improve.</span></h2><p class="muted">I use coding practice and hands-on projects to strengthen programming and problem-solving skills.</p></div>
+<div class="profile-links">
+<a href="{{ profile.github }}" target="_blank"><strong>GitHub</strong><span>View projects →</span></a>
+<a href="{{ profile.leetcode }}" target="_blank"><strong>LeetCode</strong><span>View coding practice →</span></a>
+</div>
+</div>
+</section>
+
+<section id="contact" class="section contact">
+<div class="container">
+<div class="contact-box">
+<p class="section-label">09 — CONTACT</p>
+<h2>Let's build something <span>intelligent.</span></h2>
+<p class="muted">Interested in learning, building, collaborating and exploring opportunities in AI, software development and technology.</p>
+<div class="contact-links">
+<a href="mailto:{{ profile.email }}">Email</a>
+<a href="{{ profile.linkedin }}" target="_blank">LinkedIn</a>
+<a href="{{ profile.github }}" target="_blank">GitHub</a>
+<a href="{{ url_for('static', filename='assets/resume.pdf') }}">Resume</a>
+</div>
+<form action="{{ url_for('contact') }}" method="post" class="contact-form">
+<input name="name" type="text" placeholder="Your name" required>
+<input name="email" type="email" placeholder="Your email" required>
+<textarea name="message" rows="5" placeholder="Your message" required></textarea>
+<button class="button primary" type="submit">Send Message</button>
+</form>
+{% if contact_status %}<p class="form-status">{{ contact_status }}</p>{% endif %}
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="container footer">
+<div><h3>Madan_K_G<span>.</span></h3><p>Computer Science Student · AI/ML Enthusiast · Python Developer</p></div>
+<p>Building intelligent applications, one project at a time.</p>
+<p>© 2026 Madan_K_G</p>
+</div>
+</footer>
+
+</body>
+</html>
